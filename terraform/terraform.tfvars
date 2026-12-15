@@ -13,5 +13,5 @@ admin_password = "YourSecureVMPassword123!"
 
 # Database Configuration
 mysql_admin_username = "mysqladmin"
-mysql_admin_password = "YourSecureMySQLPassword123!"
+mysql_admin_password = "CHANGE_ME"
 mysql_database_name  = "bookreviews_dev"
