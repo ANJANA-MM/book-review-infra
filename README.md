@@ -122,7 +122,7 @@ The resources created by Terraform, as shown in the Azure Portal.
 
 ### App in the browser
 
-![App in the browser](images/app.png)
+![App in the browser](images/book-review-app.png)
 
 The Book Review application accessed through the frontend VM's public IP address.
 
