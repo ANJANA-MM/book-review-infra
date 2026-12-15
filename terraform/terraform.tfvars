@@ -9,7 +9,7 @@ public_subnet_address_prefixes = ["10.0.1.0/24"]
 
 # Virtual Machine Configuration
 admin_username = "azureuser"
-admin_password = "YourSecureVMPassword123!"
+admin_password = "CHANGE_ME"
 
 # Database Configuration
 mysql_admin_username = "mysqladmin"
