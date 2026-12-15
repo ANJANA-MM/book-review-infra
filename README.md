@@ -131,7 +131,7 @@ The Book Review application accessed through the frontend VM's public IP address
 The following video demonstrates the Book Review application
 running on the Azure infrastructure provisioned using Terraform.
 
-[Watch the application demo](https://drive.google.com/drive/folders/1-rgZt2075X6Psincrb1O5VVF6r2_3Zu4?usp=sharing)
+[Watch the application demo](https://drive.google.com/file/d/1pu9KSBdJ0B2Hdndr3npx23JPWFR07Avv/view?usp=sharing)
 
 ---
 
