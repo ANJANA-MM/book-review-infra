@@ -8,7 +8,7 @@ I built it to learn how to organize infrastructure into reusable Terraform modul
 
 ## Architecture
 
-![Architecture diagram](images/architecture.png)
+![Architecture diagram](images/architecture-diagram.png)
 
 ### Infrastructure
 
