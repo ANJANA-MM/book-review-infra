@@ -134,6 +134,8 @@ While provisioning the infrastructure, I encountered an error when creating the 
 
 After reviewing the pipeline logs, I identified that the server name was already in use.
 
+![MySQL server naming conflict](images/mysql-naming-error.png)
+
 Azure requires MySQL Flexible Server names to be globally unique because the server name is used as part of its DNS hostname.
 
 I updated the server name in the Terraform configuration and pushed the changes to GitHub.
